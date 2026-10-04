@@ -26,11 +26,12 @@ on the two games. Offer, progress and hand-in lines come from the same source,
 so where the text diverged you will hear the Retail telling. This note stands
 until the clips are re-read from Classic text.
 
-## It does nothing on its own
+## The reader is included
 
-Everything that decides when to play a clip is in the engine addon,
-[QuestWordHunter — German Voiceover](https://github.com/Ironship/WordHunterWoW-Voice-DE).
-It is a hard dependency: without it the client will not load this pack at all.
+This pack includes the same reader as
+[QuestWordHunter — German Voiceover](https://github.com/Ironship/WordHunterWoW-Voice-DE)
+and works on its own. When several packs are installed, their shared engine
+starts once. WordHunterWoW is optional and adds clickable vocabulary learning.
 
 ## The audio is in this repository
 
@@ -53,6 +54,6 @@ engine computes that name and asks the client for it, so there is no index that
 can fall out of step with the files. The two-digit folder is there only so that
 nothing has to open a directory of tens of thousands of clips.
 
-Retail 12.1 (interface 120100) and Classic Era (11509) — one manifest each.
+Retail 12.1, Classic Era (11509) and Forever (16001) — two manifests.
 GPL v3, see `LICENSE`. The audio carries CC BY-NC 4.0, which `NOTICE` sets out:
 this is given away and may not be sold.

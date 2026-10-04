@@ -1,9 +1,15 @@
-## Interface: 120100, 120105
+## Interface: 120100, 120105, 16001
 ## Title: QuestWordHunter - German Voiceover: Classic
-## Notes: German quest audio for Classic. Needs WordHunterWoW-Voice-DE.
+## Notes: German quest audio for Classic, with the reader built in. Any pack works on its own.
 ## IconTexture: Interface\AddOns\WordHunterWoW-Voice-DE-Classic\icon
 ## Author: Ironship
-## Version: 1.0.2
-## Dependencies: WordHunterWoW-Voice-DE
+## Version: 2.0.1
+## SavedVariables: WordHunterWoWVoiceDB
+## OptionalDeps: WordHunterWoW
 
+Naming.lua
+Talker.lua
+Voice.lua
+PlayButtons.lua
+Settings.lua
 Part.lua
